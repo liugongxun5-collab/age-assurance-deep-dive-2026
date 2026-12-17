@@ -1,0 +1,211 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Age Assurance 深度版 · 2026-12</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--line:#e4e1d8;--accent:#b4441f;--fact:#2f6b3a;--est:#8a6a12;--spec:#7a3b8f;--hyp:#1f5f8f;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ecebe6;--muted:#a19f97;--line:#2e2d2a;--accent:#e07a50;--fact:#7fc48a;--est:#e0b84f;--spec:#c995dc;--hyp:#7fb6e0;--card:#1c1c1a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",system-ui,sans-serif}
+main{max-width:940px;margin:0 auto;padding:48px 22px 96px}
+header h1{font-size:2rem;line-height:1.3;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 24px}
+h2{font-size:1.45rem;margin:56px 0 12px;padding-top:12px;border-top:2px solid var(--fg)}
+h3{font-size:1.12rem;margin:28px 0 8px}
+a{color:var(--accent)}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px}
+nav.toc ol{margin:6px 0;padding-left:20px}
+.legend span,.tag{display:inline-block;font-size:.75rem;font-weight:600;border-radius:4px;padding:0 6px;margin-right:4px;border:1px solid currentColor;line-height:1.6;vertical-align:1px}
+.f{color:var(--fact)} .e{color:var(--est)} .s{color:var(--spec)} .h{color:var(--hyp)}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0}
+.box.hyp{border-left-color:var(--hyp)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:14px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted)}
+sup a{text-decoration:none;font-size:.75em;margin-left:1px}
+ol.refs{font-size:.85rem;color:var(--muted);padding-left:26px}
+ol.refs li{margin:3px 0;word-break:break-all}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.grid div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.grid b{display:block;font-size:1.5rem;line-height:1.2}
+.grid small{color:var(--muted)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0;font-size:.9rem}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px}
+.flow i{color:var(--muted);font-style:normal}
+.changelog{font-size:.9rem;color:var(--muted)}
+footer{margin-top:64px;color:var(--muted);font-size:.85rem}
+</style></head><body><main>
+<header>
+<h1>Age Assurance 深度版：技术、法规与平台实践</h1>
+<p class="sub">Project：Safety &amp; Security Trends · JACK-18 · 截至 2026-12-17 · 基于 <a href="https://liugongxun5-collab.github.io/safety-security-trends-2026/">JACK-16 趋势总览 v2</a> 第 3 节展开 · 中文</p>
+<p class="legend">证据标注：<span class="f">事实</span>一手来源（法条、监管机构、公司官方、法院/SEC 文件）或多家可信来源一致 · <span class="e">待核</span>只有二手、厂商或聚合来源，或来源之间冲突 · <span class="s">推测</span>本报告的判断</p>
+</header>
+
+<div class="box">
+<b>核心判断（深度版）</b>
+<ol>
+<li><b>法律在把年龄判断往下层推，但责任没有跟着往下走。</b>美国州法（德州、阿拉巴马、犹他、路易斯安那、加州）和巴西 ECA Digital 要求应用商店或操作系统提供年龄信号；但英国 Ofcom 明确表示，收到商店/OS 信号不自动等于“高度有效的年龄保障”，合规责任仍在 App 自己身上<span class="tag f">事实</span><sup><a href="#r17">17</a>,<a href="#r18">18</a></sup>。欧盟 Kids Act 提案则要求“经认证、独立于平台”的核验<span class="tag f">事实</span><sup><a href="#r25">25</a>,<a href="#r26">26</a></sup>。所以“系统信号 = 安全港”只在美国部分州成立，平台必须按法域做多套方案。<span class="tag s">推测</span></li>
+<li><b>2027 上半年是合规密集期。</b>阿拉巴马、加州 1 月 1 日生效，巴西 1 月起正式执法检查，犹他 5 月 6 日，英国 16 岁以下社交媒体禁令预计 5 月，路易斯安那 7 月 1 日；欧盟各成员国须在 2026 年底前提供 EUDI 钱包和年龄核验 App<span class="tag f">事实</span><sup><a href="#r4">4</a>,<a href="#r5">5</a>,<a href="#r6">6</a>,<a href="#r10">10</a>,<a href="#r23">23</a>,<a href="#r28">28</a>,<a href="#r35">35</a></sup>。</li>
+<li><b>“查过了”不等于“查准了”。</b>Roblox 上线强制年龄检查一周内就出现已验证账号低价转售、画胡子骗过面部估计的报道<span class="tag e">待核</span><sup><a href="#r65">65</a>,<a href="#r66">66</a></sup>；澳大利亚禁令实施三个月后，eSafety 自己的调查显示 8 成以上青少年仍在用社交媒体，并批评平台允许反复重试<span class="tag f">事实</span><sup><a href="#r32">32</a>,<a href="#r33">33</a></sup>。监管关注点已经从“有没有年龄检查”转向“检查能不能被绕过、有没有持续保障”。<span class="tag s">推测</span></li>
+<li><b>和解协议正在变成事实上的规则。</b>Roblox 与阿拉巴马的和解条款要求：所有用户先完成年龄保障才能聊天；涉及未成年人的通信不得端到端加密；并带有“最惠州”条款，以后给别的州更好的条件，阿拉巴马自动享有<span class="tag f">事实</span><sup><a href="#r60">60</a>,<a href="#r61">61</a></sup>。多州和解会把最严格的条款扩散成全国基线。<span class="tag s">推测</span></li>
+<li><b>厂商层的风险是平台风险。</b>2026 年 Persona 前端代码暴露事件导致 Discord 终止合作、推迟全球上线；Yoti 被西班牙 AEPD 罚款 95 万欧元（上诉中，罚款暂缓执行）<span class="tag f">事实</span><sup><a href="#r48">48</a>,<a href="#r49">49</a>,<a href="#r50">50</a>,<a href="#r51">51</a>,<a href="#r52">52</a></sup>。依赖单一年龄厂商的大平台，需要把厂商的安全和隐私事故当作自己的业务连续性风险。<span class="tag s">推测</span></li>
+</ol>
+</div>
+
+<nav class="toc"><b>目录</b><ol>
+<li><a href="#verify">v2 待核清单核查结果</a></li>
+<li><a href="#threat">现状与威胁：年龄保障是怎么被绕过的</a></li>
+<li><a href="#tech">关键技术与玩家</a></li>
+<li><a href="#law">法规动态（按法域）</a></li>
+<li><a href="#cases">具体案例</a></li>
+<li><a href="#roblox">对大型 UGC 平台（如 Roblox）的启示</a></li>
+<li><a href="#open">仍未解决的问题</a></li>
+<li><a href="#refs">来源</a></li>
+</ol></nav>
+
+<h2 id="verify">1. v2 待核清单核查结果</h2>
+<p>下表覆盖 v2 第 7 节 Age 线的 4 项，以及 v2 第 3 节中标注为“待核”的 Age 相关条目。</p>
+<table>
+<tr><th>条目（v2 原表述）</th><th>核查结论</th><th>状态</th></tr>
+<tr><td>第五巡回法院对 SB 2420 的实体裁决</td><td>截至 2026-12 中旬<b>尚未作出实体裁决</b>。2026-08 已开庭；暂停禁令的裁定仍有效，法律可执行。最高法院 7 月拒绝撤销暂停令，这<b>不是实体裁决</b>（部分倡导团体称其为“胜诉”，表述不准确）。暂停令理由中，合议庭倾向认为商店上架属于商业言论，只需中度审查，不必严格审查，但这只是初步意见。<sup><a href="#r1">1</a>,<a href="#r2">2</a>,<a href="#r68">68</a></sup></td><td><span class="tag f">事实</span>已核</td></tr>
+<tr><td>加州 AB 1043 的法定年龄段</td><td>四档：13 岁以下、13–15、16–17、18 岁及以上（与 CCPA 一致），和 v2 一致。另有 AB 1856 提议把开源操作系统排除在“OS 提供方”之外，立法状态未确认。<sup><a href="#r10">10</a>,<a href="#r11">11</a>,<a href="#r12">12</a></sup></td><td><span class="tag f">事实</span>年龄段已核 · <span class="tag e">待核</span>AB 1856</td></tr>
+<tr><td>加州 AB 1043 的总检察长规则，意见征询截至 2027-01-08</td><td><b>没有找到任何公开依据。</b>没有检索到 AB 1043 的总检察长规则制定或征询期公告；AB 1043 由总检察长执法，但法条本身不依赖配套规则即可生效。v2 这条可能有误，建议从报告中删除，除非有内部来源。另外：阿拉巴马总检察长确实在 2026-11 就其州法发出了信息征询（RFI），v2 可能把两者混淆了。<sup><a href="#r8">8</a>,<a href="#r10">10</a>,<a href="#r13">13</a></sup></td><td><span class="tag e">待核</span>疑似有误</td></tr>
+<tr><td>（新增）AB 1043 是否已被法院禁止</td><td>有维基百科条目称该法已被联邦法院禁止，但检索不到对应的起诉或裁定；有第三方追踪站点称在加州联邦法院和第九巡回法院的 RECAP 记录中未发现针对该法的诉讼。目前按<b>未被禁止、2027-01-01 生效</b>处理。<sup><a href="#r13">13</a></sup></td><td><span class="tag e">待核</span>倾向未被禁止</td></tr>
+<tr><td>Ofcom 对系统级信号的立场</td><td>已明确：Ofcom <b>不承诺</b>“收到商店/OS 年龄信号即构成高度有效年龄保障”；认为垂直整合的商店（Apple、Google）有能力提供可靠信号，但发现所查商店“未能一致地用年龄保障正确识别儿童”；合规责任仍在受监管的 App。Ofcom 正在调查依赖 Apple OS 信号的 Aylo（Pornhub），结果会成为风向标；承诺 2027-01 前发布商店层保护的专门报告。<sup><a href="#r17">17</a>,<a href="#r18">18</a>,<a href="#r19">19</a></sup></td><td><span class="tag f">事实</span>已核</td></tr>
+<tr><td>EUDI 钱包落地进度</td><td>法定期限：各成员国须在 2026 年底前提供至少一个钱包；委员会建议 (EU) 2026/1035 要求成员国在 2026-12-31 前提供保护隐私的年龄核验方案（可以是独立 App，也可以集成进钱包）。实际进度参差：意大利 IT-Wallet、丹麦方案已上线；有追踪站点称截至 2026-10-12 没有任何成员国的钱包通过认证；据报道德国不采用委员会的白标年龄核验 App，改走 EUDI 钱包的年龄属性，钱包定于 2027-01-02 上线。<sup><a href="#r28">28</a>,<a href="#r29">29</a>,<a href="#r30">30</a></sup></td><td><span class="tag f">事实</span>期限 · <span class="tag e">待核</span>各国状态</td></tr>
+<tr><td>犹他、路易斯安那、阿拉巴马的生效日期</td><td>犹他 <b>2027-05-06</b>（HB 498 推迟一年，并修改执法框架；CCIA 已于 2026-04 撤诉）；路易斯安那 <b>2027-07-01</b>（HB 977 推迟一年）；阿拉巴马 <b>2027-01-01</b>，且是<b>唯一溯及既有账号</b>的州法，CCIA 于 2026-10-28 起诉，初步禁令申请待决。v2 中“犹他修法后只保留私人诉权”未能核实。<sup><a href="#r3">3</a>,<a href="#r4">4</a>,<a href="#r5">5</a>,<a href="#r6">6</a>,<a href="#r7">7</a>,<a href="#r9">9</a></sup></td><td><span class="tag f">事实</span>日期已核 · <span class="tag e">待核</span>犹他执法细节</td></tr>
+<tr><td>Google Play Age Signals “2026-12-11 起全球返回”；“未共享时字段为空”</td><td>官方文档写的是“将在 2026-12-11 前开始对所有用户返回结果”，这是计划表述；没有找到截止日之后的确认公告。v0.0.6（2026-11）新增 <code>getApplicableAgeFeatures()</code>。据第三方转述，Google 通知开发者：加州和巴西对所有用户强制共享。“未共享时字段为空”仍未在官方文档中核实。<sup><a href="#r36">36</a>,<a href="#r37">37</a>,<a href="#r38">38</a></sup></td><td><span class="tag f">事实</span>计划 · <span class="tag e">待核</span>实际上线、空值语义</td></tr>
+<tr><td>Roblox 已验证账号约 5 美元转售</td><td>2026-01 上线后数日内，媒体报道 eBay 上出现约 4–4.45 美元的已验证账号，eBay 称正在下架。属于早期现象，目前规模不明。<sup><a href="#r65">65</a></sup></td><td><span class="tag f">事实</span>（媒体报道）</td></tr>
+<tr><td>Roblox MDL 案件数 203 件</td><td>各来源口径不一：约 180、196（截至 2026-11-02）、203、207（JPML 统计口径）。结论：MDL 3166 约 200 件，具体数字取决于统计口径；尚无全局和解，已任命和解特别主事人。<sup><a href="#r59">59</a>,<a href="#r67">67</a></sup></td><td><span class="tag e">待核</span>口径不一</td></tr>
+<tr><td>多州和解合计约 3,580 万美元</td><td><b>已过时。</b>Roblox 2026 Q3 10-Q 显示已与阿拉巴马、密西西比、内华达、南达科他、西弗吉尼亚、堪萨斯和解，并仍在与其他州谈判；前 9 个月为和解计提 1.4 亿美元费用。已公开金额：阿拉巴马 1,220 万、西弗吉尼亚约 1,100–1,150 万、内华达约 1,200 万、南达科他 1,500 万美元。<sup><a href="#r59">59</a>,<a href="#r60">60</a>,<a href="#r62">62</a>,<a href="#r63">63</a></sup></td><td><span class="tag f">事实</span>（SEC 文件、州总检察长）· 部分金额 <span class="tag e">待核</span></td></tr>
+<tr><td>Roblox 诉讼质疑年龄检查的准确性和可绕过性</td><td>内布拉斯加州在起诉中明确指称 Roblox 现有年龄检查技术不足。<sup><a href="#r64">64</a></sup></td><td><span class="tag f">事实</span>（媒体报道诉状内容）</td></tr>
+</table>
+
+<h2 id="threat">2. 现状与威胁：年龄保障是怎么被绕过的</h2>
+<p>2026 年是“强制年龄检查”大规模落地的第一年。Roblox 全球聊天绑定年龄检查，澳大利亚 16 岁以下禁令生效，英国 OSA 儿童保护条款进入执法期。把公开证据按攻击方式整理如下：</p>
+<table>
+<tr><th>#</th><th>绕过方式</th><th>公开证据</th><th>对 UGC 平台的含义</th></tr>
+<tr><td>T1</td><td><b>低成本外观伪装</b>：画皱纹、胡子，对镜头展示名人照片</td><td>Roblox 上线首周的报道（例如画胡子、用 Kurt Cobain 照片被判为 21+）<span class="tag e">待核</span><sup><a href="#r65">65</a>,<a href="#r66">66</a></sup>。CloudsPress 的分析认为，这些是“个案异常输出”，不能证明存在通用绕过方法<span class="tag e">待核</span><sup><a href="#r66">66</a></sup>。</td><td>活体检测和呈现攻击检测（PAD）是面部估计的必备项，而不是可选项。</td></tr>
+<tr><td>T2</td><td><b>已验证账号转售</b></td><td>eBay 上 4 美元左右的 Roblox 已验证账号<span class="tag f">事实</span><sup><a href="#r65">65</a></sup>；也有报道称存在儿童账号被出售<span class="tag e">待核</span><sup><a href="#r65">65</a></sup>。</td><td>年龄检查是“一次性事件”，账号的实际使用者会变。需要持续保障：设备变化、行为与年龄段不一致时重新核验。</td></tr>
+<tr><td>T3</td><td><b>反复重试直到通过</b></td><td>eSafety 2026-03 合规报告批评平台“允许儿童反复重试直到通过”、并用提示语鼓励未成年人尝试年龄检查<span class="tag f">事实</span><sup><a href="#r32">32</a></sup>。</td><td>重试次数、间隔、换方式的策略本身就是合规要点；监管者会查。</td></tr>
+<tr><td>T4</td><td><b>注入攻击 / AI 生成人脸</b>：绕过摄像头，直接把合成视频流注入采集管线</td><td>学术综述把打印照片、视频回放、3D 面具和深度伪造列为面部年龄估计的呈现攻击，并呼吁做专门的 PAD 测试<span class="tag f">事实</span><sup><a href="#r44">44</a></sup>。“2026-04 Telegram 上出售注入工具包”只见于厂商博客，转引的原始调查未能核实<span class="tag e">待核</span><sup><a href="#r45">45</a></sup>。</td><td>活体认证通常只覆盖“摄像头前的攻击”，不覆盖“注入”。采购时要单独问注入攻击检测（IAD）。</td></tr>
+<tr><td>T5</td><td><b>借用成人账号或设备</b>：用家长的手机、家长的 Apple/Google 账号</td><td>系统级信号的源头多为自报或家长设定，Ofcom 发现商店“未能一致地正确识别儿童”<span class="tag f">事实</span><sup><a href="#r18">18</a></sup>。</td><td>信号质量问题会直接传导给依赖信号的 App。</td></tr>
+<tr><td>T6</td><td><b>VPN 和跨法域</b></td><td>澳大利亚禁令实施后多份报告讨论 VPN 绕过；eSafety 三个月评估把 8 成以上青少年仍在用社交媒体主要归因于平台年龄保障薄弱<span class="tag f">事实</span><sup><a href="#r33">33</a></sup>。</td><td>按 IP 定法域不可靠，账号层面的法域判定需要多信号。</td></tr>
+</table>
+<p><span class="tag s">推测</span>威胁的重心正在从 T1（低成本伪装）向 T2、T4 移动。前者会随着 PAD 普及而失效，后者对应的是有利可图的黑产：已验证账号可以转卖，注入工具可以商品化。这和 Fraud &amp; Bot 线（v2 第 4 节）里篡改证件和深度伪造 KYC 的上升是同一条曲线。</p>
+
+<h2 id="tech">3. 关键技术与玩家</h2>
+<h3>3.1 技术栈：五类方法的定位</h3>
+<table>
+<tr><th>方法</th><th>强度</th><th>现状</th><th>主要短板</th></tr>
+<tr><td>自报年龄</td><td>弱</td><td>各法域普遍认定不足：Ofcom 不认可为高度有效；欧盟 Kids Act 提案明确自报不够<span class="tag f">事实</span><sup><a href="#r17">17</a>,<a href="#r26">26</a></sup></td><td>—</td></tr>
+<tr><td>系统级年龄信号（Apple Declared Age Range、Google Play Age Signals）</td><td>取决于源头</td><td>Apple 已为德州、犹他、路易斯安那、巴西、澳大利亚、新加坡提供年龄类别<span class="tag f">事实</span><sup><a href="#r39">39</a>,<a href="#r40">40</a>,<a href="#r41">41</a></sup>；Google 2026-07 在巴西上线，计划年底全球覆盖<span class="tag f">事实</span><sup><a href="#r36">36</a>,<a href="#r38">38</a></sup>；巴西法令要求商店和 OS 免费提供有限的年龄信号<span class="tag f">事实</span><sup><a href="#r34">34</a></sup></td><td>覆盖不到网页和 PC 端；源头多为自报或家长设定；不同法域的法律效力不同</td></tr>
+<tr><td>面部年龄估计</td><td>中（对未成年人约 ±1.3–1.6 岁）</td><td>NIST FATE 年龄估计（AEV）持续评测，结果 2026-09-29 更新；领先算法在 0–17 岁的平均绝对误差约 1.25–1.55 岁，年龄越大误差越大，可达 3–4 岁以上<span class="tag f">事实</span><sup><a href="#r42">42</a>,<a href="#r43">43</a></sup>。Roblox 自称 18 岁以下 MAE 1.4 岁，处于同一区间<span class="tag f">事实</span><sup><a href="#r53">53</a></sup></td><td>阈值附近（13、16、18 岁）误判集中；MAE 掩盖误差方向（NIST 另报平均误差 ME）；PAD/IAD 能力差异大</td></tr>
+<tr><td>证件核验</td><td>强</td><td>高风险功能和申诉的通用手段</td><td>摩擦大，隐私风险高；未成年人多无证件；篡改证件上升</td></tr>
+<tr><td>可复用年龄凭证（AgeKey、EUDI 钱包、Yoti Age Connect）</td><td>取决于发证时的核验方法</td><td>OpenAge（由 k-ID 主导）的 AgeKey 基于 FIDO2 passkey，只存“通过了什么年龄检查”，不存身份；Persona、Incode、Veratad 于 2026-01 加入；Meta 称 2026 年在其平台支持 AgeKey，Socure 接入<span class="tag f">事实</span><sup><a href="#r46">46</a>,<a href="#r47">47</a></sup>。欧盟 Kids Act 提案把“独立于平台的认证方案 + EUDI 钱包”作为核心路径<span class="tag f">事实</span><sup><a href="#r26">26</a></sup></td><td>发行方生态仍分散；Meta 是否已实际上线未核实<span class="tag e">待核</span>；OpenAge 自称公益倡议，但主导方 k-ID 是营利公司，存在治理质疑<span class="tag e">待核</span><sup><a href="#r46">46</a></sup></td></tr>
+</table>
+
+<h3>3.2 厂商格局：2026 年的三个变化</h3>
+<ol>
+<li><b>从“单次检查 API”走向“编排 + 凭证”。</b>OpenAge 把 Persona、Incode、Veratad 等原本竞争的厂商拉进同一个可复用凭证网络<span class="tag f">事实</span><sup><a href="#r46">46</a></sup>；FTC 2026-01 年龄核验研讨会后，k-ID 等厂商主打“编排与互操作”<span class="tag e">待核</span>。</li>
+<li><b>监管给了数据使用的“窄口子”。</b>FTC 2026-02-25 发布 COPPA 政策声明：如果收集个人信息仅用于判断年龄、不做他用并及时删除，即使未事先取得家长同意，FTC 也不会依 COPPA 执法；FTC 同时将启动 COPPA 规则修订，纳入年龄核验机制<span class="tag f">事实</span><sup><a href="#r16">16</a></sup>。这降低了美国平台对 13 岁以下用户做面部估计的法律风险，但条件是“不留存、不复用”。</li>
+<li><b>厂商事故直接改变平台决策。</b>见第 5 节 Discord/Persona 和 Yoti 案例。</li>
+</ol>
+<p><span class="tag s">推测</span>v2 关于“厂商分化”的判断成立，且速度比预期快：一年内已出现“凭证联盟（OpenAge）”“平台换供应商（Discord 从 Persona 转向 k-ID）”“监管罚款（Yoti）”三种信号。能同时提供 PAD/IAD、凭证发行、合规审计证据的厂商会成为大平台的首选；纯“面部估计 API”的议价能力会继续下降。</p>
+
+<h2 id="law">4. 法规动态（按法域）</h2>
+<h3>4.1 美国：州法、联邦法案与 FTC</h3>
+<table>
+<tr><th>法律</th><th>模式</th><th>生效 / 状态</th></tr>
+<tr><td>德州 SB 2420</td><td>商店核验 + 逐次家长同意</td><td>2026-06 起生效（第五巡回法院暂停禁令）；实体裁决待出<span class="tag f">事实</span><sup><a href="#r1">1</a>,<a href="#r2">2</a></sup></td></tr>
+<tr><td>阿拉巴马 HB 161（Act 2026-59）</td><td>商店问责，<b>溯及既有账号</b></td><td>2027-01-01；CCIA 2026-10-28 起诉，初步禁令待决；州总检察长 2026-11 就配套规则发出 RFI<span class="tag f">事实</span><sup><a href="#r6">6</a>,<a href="#r7">7</a>,<a href="#r8">8</a></sup></td></tr>
+<tr><td>犹他（经 HB 498 修订）</td><td>商店问责</td><td>2027-05-06；CCIA 已撤诉<span class="tag f">事实</span><sup><a href="#r4">4</a>,<a href="#r9">9</a></sup></td></tr>
+<tr><td>路易斯安那（经 HB 977 修订）</td><td>商店问责</td><td>2027-07-01<span class="tag f">事实</span><sup><a href="#r5">5</a></sup></td></tr>
+<tr><td>加州 AB 1043</td><td>OS 自报信号，不要求证件</td><td>2027-01-01；过失违规每名儿童最高 2,500 美元，故意违规 7,500 美元，由总检察长执法；未发现诉讼<span class="tag f">事实</span><sup><a href="#r10">10</a>,<a href="#r11">11</a>,<a href="#r13">13</a></sup></td></tr>
+<tr><td>联邦 KIDS Act（众议院一揽子法案）</td><td>整合 14 项儿童安全法案，去掉了参议院要求的“注意义务”条款</td><td>众议院 2026-06-29 以 267–117 通过；参议院前景不明。白宫与参议员 Blackburn 正在谈一个可能包含众议院版 App Store Accountability Act 和州法优先条款的组合方案<span class="tag f">事实</span><sup><a href="#r14">14</a>,<a href="#r15">15</a></sup></td></tr>
+<tr><td>FTC COPPA 政策声明</td><td>年龄核验目的的数据处理执法豁免</td><td>2026-02-25 起有效，直至 COPPA 规则修订完成<span class="tag f">事实</span><sup><a href="#r16">16</a></sup></td></tr>
+</table>
+<p><span class="tag s">推测</span>联邦层面最值得关注的是<b>州法优先条款</b>。如果联邦版 App Store Accountability Act 带着优先条款通过，德州、阿拉巴马等州法的差异会被收敛为一套联邦标准；在那之前，平台要按“最严格州”设计。参议院在 2027 年之前通过的可能性不高。</p>
+
+<h3>4.2 英国</h3>
+<ul>
+<li><span class="tag f">事实</span>Ofcom 2026-07 发布年龄保障法定报告，称需要更强硬的行动；2026-10 发布“16 岁门槛的高度有效年龄保障快速评估”和儿童使用应用商店报告；对系统信号的立场见第 1 节<sup><a href="#r17">17</a>,<a href="#r18">18</a>,<a href="#r19">19</a></sup>。</li>
+<li><span class="tag f">事实</span>执法以色情网站为主：2026 年 11 月底对 4 家色情网站合计罚款 87.5 万英镑；4chan 因未部署有效年龄保障被罚 5 万英镑并按日加罚<sup><a href="#r20">20</a></sup>。据二手统计，2026 年相关罚款共 12 笔、超过 680 万英镑<span class="tag e">待核</span><sup><a href="#r21">21</a></sup>。</li>
+<li><span class="tag f">事实</span>政府 2026-06-15 宣布禁止社交媒体向 16 岁以下用户提供服务（即使家长同意也不行），预计 2027 年春季（有报道称 2027-05-26）实施，仍需议会批准<sup><a href="#r22">22</a>,<a href="#r23">23</a>,<a href="#r24">24</a></sup>。</li>
+<li><span class="tag e">待核</span>对游戏平台的适用：多家媒体称 Roblox 等游戏不在禁令范围内，但政府计划限制 16 岁以下用户在游戏等服务上接触陌生人联系和直播等“有害功能”；具体边界取决于条例草案和 Ofcom 的执法方式<sup><a href="#r23">23</a>,<a href="#r24">24</a></sup>。</li>
+</ul>
+
+<h3>4.3 欧盟</h3>
+<ul>
+<li><span class="tag f">事实</span><b>EU Kids Act 提案（COM(2026) 681，2026-09-17）</b>：高风险社交网络和视频平台统一最低开户年龄 15 岁（特殊情况可降至 13 岁）；自报年龄不够，须使用独立于平台的认证核验方案（欧盟年龄核验 App，后续是 EUDI 钱包）；如果平台能以高置信度证明用户已满 15 岁（例如注册时长、支付数据），可免于核验；安全设计义务扩展到<b>在线游戏和视频游戏平台</b>，并要求<b>允许用户创作游戏的平台</b>采取措施让用户创作的游戏也符合规定；纳入 DSA 执法体系<sup><a href="#r25">25</a>,<a href="#r26">26</a></sup>。目前仍是提案，需要议会和理事会谈判。</li>
+<li><span class="tag f">事实</span>DSA 执法：委员会 2026-04 初步认定 Meta 未能把 13 岁以下用户挡在 Facebook、Instagram 之外，构成违规；2026-03 对 Snapchat 立案；据委员会工作文件，未成年人保护领域已有 10 项初步认定<sup><a href="#r27">27</a></sup>。</li>
+<li><span class="tag f">事实</span>委员会建议 (EU) 2026/1035：成员国在 2026-12-31 前提供保护隐私的年龄核验方案<sup><a href="#r28">28</a></sup>。实际落地参差，见第 1 节。</li>
+<li><span class="tag f">事实</span>2026-07 专家组建议对 13 岁以下用户限制社交媒体，并将范围扩展到“social media+”，包括 AI 陪伴、应用商店以及带有成瘾性或不适龄功能的游戏平台；欧洲议会主张 16 岁<sup><a href="#r25">25</a>,<a href="#r27">27</a></sup>。</li>
+</ul>
+
+<h3>4.4 其他法域</h3>
+<ul>
+<li><span class="tag f">事实</span><b>澳大利亚</b>：2025-12-10 禁令生效；首月平台限制约 470 万个 16 岁以下账号（账号数，不是人数）；2026-03 eSafety 对 Facebook、Instagram、Snapchat、TikTok、YouTube 立案调查；2026-07 评估显示 8 成以上青少年仍在使用社交媒体<sup><a href="#r31">31</a>,<a href="#r32">32</a>,<a href="#r33">33</a></sup>。</li>
+<li><span class="tag f">事实</span><b>巴西 ECA Digital（Law 15.211）</b>：2026-03-17 生效；Decree 12.880/2026 规定年龄评估、家长监督和广告义务；应用商店和 OS 须免费向开发者提供有限的年龄信号（不含生日和画像数据）；ANPD 已转为监管机构，2026-08 至 11 月为适应期，2027-01 起正式执法检查；罚款最高 5,000 万雷亚尔或巴西营收的 10%<span class="tag e">待核</span><sup><a href="#r34">34</a>,<a href="#r35">35</a></sup>。</li>
+</ul>
+
+<h3>4.5 2027 合规日历</h3>
+<table>
+<tr><th>时间</th><th>事项</th></tr>
+<tr><td>2026-12-31 前后</td><td>欧盟成员国 EUDI 钱包和年龄核验方案截止；Google Play Age Signals 计划全球覆盖</td></tr>
+<tr><td>2027-01</td><td>阿拉巴马（溯及既有账号）、加州 AB 1043 生效；巴西 ANPD 正式执法检查；Ofcom 商店层保护专门报告</td></tr>
+<tr><td>2027 上半年</td><td>第五巡回法院 SB 2420 实体裁决（时间未定）；阿拉巴马初步禁令裁定</td></tr>
+<tr><td>2027-05</td><td>犹他生效（05-06）；英国 16 岁以下禁令预计实施</td></tr>
+<tr><td>2027-07-01</td><td>路易斯安那生效</td></tr>
+<tr><td>持续</td><td>EU Kids Act 立法谈判；联邦 KIDS Act / App Store Accountability Act 在参议院的进展</td></tr>
+</table>
+
+<h2 id="cases">5. 具体案例</h2>
+<h3>5.1 Roblox：2026 年年龄保障全过程</h3>
+<table>
+<tr><th>时间</th><th>事件</th></tr>
+<tr><td>2026-01-07</td><td>全球聊天功能与年龄检查绑定：Persona 面部估计，13 岁以上可选证件；分 6 个年龄段（9 岁以下、9–12、13–15、16–17、18–20、21+）<span class="tag f">事实</span><sup><a href="#r54">54</a></sup></td></tr>
+<tr><td>2026-01 上旬</td><td>已验证账号在 eBay 以约 4 美元出售；画胡子、展示名人照片骗过估计的报道<span class="tag f">事实</span><sup><a href="#r65">65</a></sup> / <span class="tag e">待核</span><sup><a href="#r66">66</a></sup></td></tr>
+<tr><td>2026-02</td><td>官方数据：截至 2026-01-31，日活 1.44 亿中 45% 完成年龄检查；已检查用户中 13 岁以下占 35%，13–17 岁占 38%，18 岁及以上占 27%<span class="tag f">事实</span><sup><a href="#r53">53</a></sup>。2-06 上线跨年龄段的“可信联系人”聊天，前提是确认线下相识<span class="tag e">待核</span></td></tr>
+<tr><td>2026-04</td><td>与阿拉巴马（1,220 万美元）、西弗吉尼亚、内华达和解：所有用户须先完成年龄保障才能聊天（2026-05-01 前）、涉及未成年人的通信不得加密、最惠州条款<span class="tag f">事实</span><sup><a href="#r60">60</a>,<a href="#r61">61</a>,<a href="#r62">62</a></sup>。宣布 Roblox Kids（5–8 岁）和 Roblox Select（9–15 岁）账号；未完成年龄检查的用户一律进入类似 Kids 的体验：不能聊天，只能玩“Mild”及以下分级的游戏<span class="tag f">事实</span><sup><a href="#r55">55</a>,<a href="#r57">57</a></sup>。“可信联系人”改名“可信好友”，13 岁以上已验证用户可以通过现场扫二维码互加<span class="tag f">事实</span><sup><a href="#r58">58</a></sup></td></tr>
+<tr><td>2026-06-18</td><td>Kids / Select 账号全球上线<span class="tag f">事实</span><sup><a href="#r56">56</a></sup></td></tr>
+<tr><td>2026-07</td><td>南达科他和解（1,500 万美元），要求所有用户接受年龄核验<span class="tag f">事实</span><sup><a href="#r63">63</a></sup></td></tr>
+<tr><td>2026-10</td><td>Q3 10-Q：已与 6 个州和解，前 9 个月和解计提 1.4 亿美元；MDL 3166 约 200 件，无全局和解<span class="tag f">事实</span><sup><a href="#r59">59</a></sup></td></tr>
+</table>
+<p><span class="tag s">推测</span>Roblox 的路径代表了大型 UGC 平台的一种“先强制、后分层”的模式：第一步用年龄检查给聊天上锁，第二步把账号体系按年龄拆开，把“未验证”默认为最保守的体验。这一设计和 EU Kids Act 的“高置信度可免核验”、英国的“陌生人联系功能限制”方向一致，属于领先实践。短板在于第 2 节的 T2、T3：检查本身可以被买卖和重试，45% 的检查覆盖率意味着另外一半以上的日活处于“默认保守”状态，对体验和留存的影响需要持续观察。</p>
+
+<h3>5.2 Discord × Persona：厂商事故如何影响平台</h3>
+<p><span class="tag f">事实</span>2026-02，Discord 结束在英国与 Persona 的小范围试点。研究人员随后发现 Persona 一个经美国政府授权的端点上公开暴露了约 2,500 个前端文件，内容涉及人脸与观察名单比对、政治公众人物筛查等功能；Persona 称该环境与生产隔离，没有个人数据泄露。另有报道指出，试点期间提交的信息最多保存 7 天，与 Discord 此前“在设备上处理”的说法不一致。Discord 将全球年龄核验推迟到 2026 下半年，改用 k-ID<sup><a href="#r48">48</a>,<a href="#r49">49</a>,<a href="#r50">50</a></sup>。</p>
+<p><span class="tag s">推测</span>教训不在于“哪家厂商更好”，而在于：(a) 用户信任的崩塌速度以天计，且会针对平台而非厂商；(b) 平台对外的隐私承诺（例如“在设备上处理”）必须和厂商的实际数据流一致，否则会被当成虚假陈述；(c) Roblox 同样使用 Persona，应把“厂商发生同类事件”纳入应急预案，包括备用厂商和切换路径。</p>
+
+<h3>5.3 Yoti × 西班牙 AEPD</h3>
+<p><span class="tag f">事实</span>2026-03-10，AEPD 以过度留存、同意无效、违法处理三项违规对 Yoti 罚款 95 万欧元，其中最大的一笔涉及生物特征数据：Yoti 主张生物特征只用于认证、不用于唯一识别，AEPD 不接受。Yoti 已向西班牙国家高等法院上诉，罚款暂缓执行<sup><a href="#r51">51</a>,<a href="#r52">52</a></sup>。</p>
+<p><span class="tag s">推测</span>这意味着在欧盟，面部年龄估计中的人脸图像大概率会被当作特殊类别数据处理。“处理后立即删除”是必要条件，但不一定够，还需要合法依据和有效同意的设计。</p>
+
+<h3>5.4 澳大利亚：最大规模的强制年龄门槛实验</h3>
+<p><span class="tag f">事实</span>首月 470 万账号受限 → 3 月合规报告点名 5 家平台的重试和引导问题 → 7 月评估显示 8 成以上青少年仍在使用<sup><a href="#r31">31</a>,<a href="#r32">32</a>,<a href="#r33">33</a></sup>。<span class="tag s">推测</span>对其他法域（英国 2027 年、欧盟 Kids Act）的启示是：监管者已经知道“账号删除数”不是有效指标，下一轮执法会看重试策略、持续保障和绕过率。</p>
+
+<h2 id="roblox">6. 对大型 UGC 平台（如 Roblox）的启示</h2>
+<table>
+<tr><th>#</th><th>建议</th><th>依据</th><th>优先级</th></tr>
+<tr><td>1</td><td><b>按法域建“年龄证据策略表”，不假设系统信号是通用安全港。</b>美国州法下，善意依赖商店信号可以免责；英国、欧盟下，系统信号只能作为输入之一，需要自己证明“高度有效”。同一个用户在不同法域，所需的证据强度不同。</td><td>§1 Ofcom 立场；§4.1；§4.3</td><td>高</td></tr>
+<tr><td>2</td><td><b>为 2027 年 1 月做好准备</b>：阿拉巴马溯及既有账号（意味着存量用户也要走商店信号流程）；加州 AB 1043 要求在下载/启动时请求 OS 信号；巴西 2027-01 正式执法。</td><td>§4.5</td><td>高</td></tr>
+<tr><td>3</td><td><b>把“可被绕过”当作一等指标</b>：限制重试次数和频率；对已验证账号做持续保障（设备、登录地、行为与年龄段不一致时重新核验）；监测外部市场上的已验证账号挂牌；在 13/16/18 岁阈值附近设置缓冲区，阈值附近的结果直接 step-up。</td><td>§2 T2、T3；§3.1 NIST 误差分布</td><td>高</td></tr>
+<tr><td>4</td><td><b>采购和审计厂商时单列 PAD 与注入攻击检测（IAD）</b>，要求第三方测试报告，而不仅是 NIST 准确率排名。</td><td>§2 T4；§3.1</td><td>中高</td></tr>
+<tr><td>5</td><td><b>降低单一年龄厂商依赖</b>：保留至少一个可切换的备用厂商；对外隐私承诺与厂商数据流逐项对齐；在欧盟按特殊类别数据设计面部估计流程。</td><td>§5.2、§5.3</td><td>中高</td></tr>
+<tr><td>6</td><td><b>接受可复用凭证作为输入</b>（AgeKey、EUDI 钱包），尤其是欧盟市场；EU Kids Act 落地后，独立认证方案可能成为必选项。</td><td>§3.1；§4.3</td><td>中</td></tr>
+<tr><td>7</td><td><b>为 EU Kids Act 的“用户创作游戏”条款做准备</b>：平台需要给创作者提供工具和接口（年龄分级问卷、按年龄段开关功能的 API、默认安全设置），让用户创作的体验也能满足要求。Roblox 现有的内容成熟度标签是基础，但需要从“标签”升级为“可执行的功能门控”。</td><td>§4.3</td><td>中（提案阶段）</td></tr>
+<tr><td>8</td><td><b>把和解条款当作产品基线来管理</b>：最惠州条款意味着任何一州的更严格条件都会扩散；产品路线图应按“最严格已签条款”规划，而不是按法律最低要求。</td><td>§5.1；核心判断 4</td><td>中</td></tr>
+<tr><td>9</td><td><b>英国 2027 年：主动对齐“陌生人联系和直播”限制</b>，即使 Roblox 不被列入社交媒体禁令范围，功能层面的限制大概率仍会适用。</td><td>§4.2</td><td>中</td></tr>
+</table>
+
+<h2 id="open">7. 仍未解决的问题</h2>
+<ul>
+<li>第五巡回法院 SB 2420 实体裁决：结果将决定“商店核验 + 逐次同意”模式能否在其他州复制。</li>
+<li>Ofcom 对 Aylo 依赖 Apple OS 信号的调查结论：会直接回答“英国能否靠系统信号合规”。</li>
+<li>Google Play Age Signals 是否已按计划在 2026-12-11 前实现全球覆盖，以及未共享时的返回语义。</li>
+<li>欧盟各成员国年龄核验 App / EUDI 钱包的实际上线情况，以及德国是否确实只走钱包路线。</li>
+<li>AB 1043 是否存在总检察长规则制定，以及 AB 1856 开源豁免的立法状态。</li>
+<li>Roblox 年龄检查覆盖率在 2026-01-31 之后的官方更新（有二手来源称 Q1 末全球 51%、美国约 65%，未见官方出处）<span class="tag e">待核</span>。</li>
+<li>注入攻击在年龄估计场景中的真实规模：目前只有厂商来源。</li>
+</ul>
+
+<h2 id="refs">8. 来源</h2><ol class="refs"><li id="r1"><a href="https://www.texaspolicyresearch.com/fifth-circuit-keeps-texas-app-store-law-alive/">Texas Policy Research — Fifth Circuit Keeps Texas App Store Law Alive</a></li><li id="r2"><a href="https://www.pearlcohen.com/fifth-circuit-stays-injunctions-against-texas-app-store-accountability-act/">Pearl Cohen — Fifth Circuit Stays Injunctions Against Texas App Store Accountability Act</a></li><li id="r3"><a href="https://www.privacyworld.blog/2026/11/app-store-age-verification-laws-your-questions-answered-updated/">Privacy World — App store age verification laws: your questions answered (2026-11)</a></li><li id="r4"><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0498.pdf">Utah Legislature — HB 498 (2026) enrolled</a></li><li id="r5"><a href="https://www.jdsupra.com/legalnews/louisiana-delays-app-store-3163634/">JD Supra — Louisiana Delays App Store Accountability Effective Date to July 2027</a></li><li id="r6"><a href="https://www.loeb.com/en/insights/passle/2026/02/alabama-becomes-the-fourth-state-to-enact-an-app-store-accountability-act">Loeb &amp; Loeb — Alabama Becomes the Fourth State to Enact an App Store Accountability Act</a></li><li id="r7"><a href="https://idtechwire.com/ccia-sues-to-block-alabamas-app-store-age-verification-law/">IDTechWire — CCIA Sues to Block Alabama's App Store Age Verification Law</a></li><li id="r8"><a href="https://www.fox10tv.com/2026/11/19/alabama-ag-asks-input-app-store-age-verification-rules-amid-lawsuit/">FOX10 — Alabama AG asks for input on app store age-verification rules amid lawsuit (2026-11)</a></li><li id="r9"><a href="https://www.jdsupra.com/legalnews/challenge-to-utah-s-app-store-6173927/">JD Supra — Challenge to Utah's App Store Accountability Act Voluntarily Dismissed</a></li><li id="r10"><a href="https://www.troutmanprivacy.com/2025/10/analyzing-californias-digital-age-assurance-act/">Troutman Pepper — Analyzing California's Digital Age Assurance Act</a></li><li id="r11"><a href="https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/faq-digital-age-assurance-act-california-youth-safety-on-the-internet">Kelley Drye — FAQs on the Digital Age Assurance Act</a></li><li id="r12"><a href="https://www.neowin.net/news/california-lawmakers-push-new-bill-to-exempt-open-source-projects-from-age-verification-law/">Neowin — California bill to exempt open-source projects from age verification law (AB 1856)</a></li><li id="r13"><a href="https://isaaccalvo.com/child-privacy-laws/california">California Children's Privacy Laws (2026) tracker</a></li><li id="r14"><a href="https://www.washingtontimes.com/news/2026/jun/29/house-passes-kids-online-safety-package-setting-battle-senate/">Washington Times — House passes kids online safety package (2026-06-29)</a></li><li id="r15"><a href="https://thehill.com/homenews/house/5946180-house-passes-kids-online-safety-package/">The Hill — House passes KIDS Act</a></li><li id="r16"><a href="https://www.ftc.gov/news-events/news/press-releases/2026/02/ftc-issues-coppa-policy-statement-incentivize-use-age-verification-technologies-protect-children">FTC — COPPA Policy Statement to Incentivize Use of Age Verification Technologies (2026-02)</a></li><li id="r17"><a href="https://www.twobirds.com/en/insights/2026/uk/the-uks-ofcom-publishes-rapid-assessment-of-highly-effective-age-assurance-at-16-and-report-on-the-r">Bird &amp; Bird — Ofcom rapid assessment of HEAA at 16 and report on app stores</a></li><li id="r18"><a href="https://www.ofcom.org.uk/online-safety/protecting-children/report-on-the-use-of-app-stores-by-children">Ofcom — Report on the use of app stores by children</a></li><li id="r19"><a href="https://www.lewissilkin.com/en/insights/2026/07/16/ofcom-warns-that-tougher-action-is-needed-on-age-assurance-following-publication-102nc4m">Lewis Silkin — Ofcom warns tougher action is needed on age assurance (2026-07)</a></li><li id="r20"><a href="https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-issues-fines-totalling-875000-to-four-porn-sites">Ofcom — Fines totalling £875,000 to four porn sites</a></li><li id="r21"><a href="https://ppc.land/ofcom-fined-12-porn-providers-over-6-8m-for-weak-or-missing-age-checks/">PPC Land — Ofcom fined 12 porn providers over £6.8m</a></li><li id="r22"><a href="https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation/outcome/growing-up-in-the-online-world-government-response-july-2026">GOV.UK — Growing up in the online world: government response (July 2026)</a></li><li id="r23"><a href="https://cybernews.com/news/uk-under-16-social-media-age-ban-2027/">Cybernews — UK gives social media platforms until May 2027 to block under-16s</a></li><li id="r24"><a href="https://www.gov.uk/government/publications/fact-sheet-new-rules-to-protect-children-online/fact-sheet-new-rules-to-protect-children-online">GOV.UK — Fact sheet: new rules to protect children online</a></li><li id="r25"><a href="https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en">European Commission — EU Kids Act (2026-09-17)</a></li><li id="r26"><a href="https://jonesday.com/en/insights/2026/11/eu-kids-act-minimum-age-15-safebydefault-design-and-mandatory-age-verification">Jones Day — EU Kids Act: minimum age 15, safe-by-default design and mandatory age verification</a></li><li id="r27"><a href="https://fpf.org/blog/the-eu-commissions-approach-to-age-verification-mobile-apps-dsa-enforcement-and-challenging-national-social-media-bans/">FPF — The EU Commission's approach to age verification</a></li><li id="r28"><a href="https://agegating.org/eu">agegating.org — European Union (Recommendation (EU) 2026/1035)</a></li><li id="r29"><a href="https://eudi-tracker.eu/en">EUDI-Wallet Tracker</a></li><li id="r30"><a href="https://eidas-pro.com/blog/eu-age-verification-app-member-states-fragmentation-may-2026">eIDAS Pro — EU age verification app: member states fragmentation</a></li><li id="r31"><a href="https://www.esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-47-million-under-16-accounts-across-australia">eSafety — Platforms restrict access to 4.7 million under-16 accounts</a></li><li id="r32"><a href="https://www.esafety.gov.au/sites/default/files/2026-03/SocialMediaMinimumAgeComplianceUpdateMarch2026.pdf">eSafety — Social Media Minimum Age: Compliance Update (March 2026)</a></li><li id="r33"><a href="https://www.usnews.com/news/world/articles/2026-07-30/most-australian-teens-still-on-social-media-three-months-after-under-16-ban-began-study-finds">US News / Reuters — Most Australian teens still on social media three months after ban (2026-07)</a></li><li id="r34"><a href="https://www.gov.br/anpd/pt-br/assuntos/eca-digital/eca-digital-english">ANPD — ECA Digital (English)</a></li><li id="r35"><a href="https://www.mayerbrown.com/en/insights/publications/2026/04/enforcement-of-brazils-eca-digital-introduces-new-obligations-for-companies">Mayer Brown — Enforcement of Brazil's ECA Digital</a></li><li id="r36"><a href="https://developer.android.com/google/play/age-signals/use-age-signals-api">Android Developers — Use Play Age Signals API (beta)</a></li><li id="r37"><a href="https://developer.android.com/google/play/age-signals/release-notes">Android Developers — Play Age Signals release notes</a></li><li id="r38"><a href="https://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html">Android Developers Blog — Google Play Age Signals API (2026-07)</a></li><li id="r39"><a href="https://developer.apple.com/news/?id=sg176nne">Apple Developer — Update for apps distributed in Texas</a></li><li id="r40"><a href="https://developer.apple.com/news?id=f5zj08ey">Apple Developer — Age requirements for apps in Brazil, Australia, Singapore, Utah, Louisiana</a></li><li id="r41"><a href="https://www.biometricupdate.com/202602/apple-updates-declared-age-range-api-for-national-state-level-age-assurance-laws">Biometric Update — Apple updates Declared Age Range API (2026-02)</a></li><li id="r42"><a href="https://pages.nist.gov/frvt/html/frvt_age_estimation.html">NIST — FATE Age Estimation and Verification</a></li><li id="r43"><a href="https://www.biometricupdate.com/202608/beyond-accuracy-what-nists-latest-age-estimation-results-mean-for-age-assurance">Biometric Update — Beyond accuracy: NIST's latest age estimation results (2026-08)</a></li><li id="r44"><a href="https://arxiv.org/pdf/2505.22401">arXiv 2505.22401 — Facial Age Estimation: A Research Roadmap</a></li><li id="r45"><a href="https://xident.io/blog/injection-attack-detection-age-assurance-liveness-certification-gap-2026/">Xident (vendor) — Injection attacks vs. age assurance</a></li><li id="r46"><a href="https://www.biometricupdate.com/202601/persona-incode-veratad-join-k-ids-openage-initiative-for-reusable-age-checks">Biometric Update — Persona, Incode, Veratad join k-ID's OpenAge (2026-01)</a></li><li id="r47"><a href="https://www.biometricupdate.com/202512/meta-socure-join-openages-reusable-age-check-initiative">Biometric Update — Meta, Socure join OpenAge</a></li><li id="r48"><a href="https://www.malwarebytes.com/blog/news/2026/02/age-verification-vendor-persona-left-frontend-exposed">Malwarebytes — Age verification vendor Persona left frontend exposed (2026-02)</a></li><li id="r49"><a href="https://fortune.com/2026/02/24/discord-peter-thiel-backed-persona-identity-verification-breach/">Fortune — Discord and Persona identity verification (2026-02-24)</a></li><li id="r50"><a href="https://www.pcgamer.com/software/platforms/discord-delays-its-global-age-verification-rollout-and-cuts-ties-with-peter-thiel-backed-verification-vendor-after-upsetting-almost-everyone-on-earth-weve-made-mistakes">PC Gamer — Discord delays global age verification rollout</a></li><li id="r51"><a href="https://idtechwire.com/spains-aepd-fines-yoti-950000-euros-for-gdpr-violations-in-digital-id-app/">IDTechWire — Spain's AEPD fines Yoti €950,000</a></li><li id="r52"><a href="https://www.mlex.com/mlex/articles/2465505">MLex — AEPD confirms Yoti fine suspended pending appeal</a></li><li id="r53"><a href="https://about.roblox.com/newsroom/2026/02/moving-beyond-self-reported-age">Roblox — Moving Beyond Self-Reported Age (2026-02)</a></li><li id="r54"><a href="https://secure.businesswire.com/news/home/20260107986568/en/Roblox-Requires-Users-Worldwide-to-Age-Check-to-Access-Chat">Business Wire — Roblox Requires Users Worldwide to Age Check to Access Chat (2026-01-07)</a></li><li id="r55"><a href="https://about.roblox.com/newsroom/2026/04/introducing-roblox-kids-and-select-accounts">Roblox — Introducing Roblox Kids and Select accounts (2026-04)</a></li><li id="r56"><a href="https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available">Roblox — Kids and Select accounts now globally available (2026-06)</a></li><li id="r57"><a href="https://techcrunch.com/2026/04/13/roblox-introduces-kids-and-select-accounts-for-age-appropriate-access-to-games-and-chat/">TechCrunch — Roblox introduces Kids and Select accounts (2026-04-13)</a></li><li id="r58"><a href="https://about.roblox.com/newsroom/2026/04/expanding-trusted-friends">Roblox — Expanding Trusted Friends (2026-04)</a></li><li id="r59"><a href="https://www.sec.gov/Archives/edgar/data/0001315098/000162828026068253/rblx-20260930.htm">SEC — Roblox Form 10-Q, Q3 FY2026</a></li><li id="r60"><a href="https://www.alabamaag.gov/attorney-general-marshall-announces-12-2-million-settlement-with-roblox-to-ensure-child-safety/">Alabama AG — $12.2 Million Settlement with Roblox</a></li><li id="r61"><a href="https://www.alabamaag.gov/wp-content/uploads/2026/04/2026-04-21_-_Roblox_AL_-_Final_Term_Sheet_-_for_Roblox_signature.pdf">Alabama AG — Roblox final term sheet (2026-04-21)</a></li><li id="r62"><a href="https://law360.com/articles/2468092">Law360 — W.Va. strikes deal with Roblox over kid safety</a></li><li id="r63"><a href="https://atg.sd.gov/OurOffice/Media/pressreleasesdetail.aspx?id=3111">South Dakota AG — Roblox settlement</a></li><li id="r64"><a href="https://www.malwarebytes.com/blog/news/2026/04/roblox-clamps-down-on-chats-and-age-checks-as-legal-pressure-builds">Malwarebytes — Roblox clamps down on chats and age checks (2026-04)</a></li><li id="r65"><a href="https://tbreak.com/roblox-age-verification-system-chaos-issues/">tbreak — Roblox verified accounts selling on eBay (citing Wired / KreeCraft)</a></li><li id="r66"><a href="https://www.cloudspress.com/robloxs-age-check-was-reportedly-fooled-by-simple-tactics-whats-actually-proven/">CloudsPress — Roblox age check bypasses: what the 2026 evidence shows</a></li><li id="r67"><a href="https://mdlupdate.com/mdl/3166-roblox-child-safety/">MDL Update — Roblox MDL 3166</a></li><li id="r68"><a href="https://www.lexology.com/library/detail.aspx?g=303f1030-af23-4d82-8351-899c6e0dae1b">Lexology — Fifth Circuit Stays Injunctions Against Texas App Store Accountability Act</a></li></ol>
+<footer>JACK-18 · 2026-12-17 · 证据标注：事实 / 待核 / 推测。厂商和第三方追踪站点的数据只代表方向。本报告只使用公开来源，不构成法律意见，也不包含任何非公开信息。</footer>
+</main></body></html>
